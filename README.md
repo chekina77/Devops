@@ -10,3 +10,6 @@ pom.xml            un descripteur Maven minimal
 src/App.java       une classe avec un main
 ```
 Modification réalisée pour le TP02.
+
+Nouvelle modification pour observer les zones Git.
+Deuxième modification pour le TP02.
