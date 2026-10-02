@@ -9,3 +9,4 @@ README.md          ce fichier
 pom.xml            un descripteur Maven minimal
 src/App.java       une classe avec un main
 ```
+Modification réalisée pour le TP02.
