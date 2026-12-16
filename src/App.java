@@ -14,4 +14,7 @@ public class App {
     }
     return false;
   }
+  public static int compterArticles() {
+    return CODES.length;
+  }
 }
