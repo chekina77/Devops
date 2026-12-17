@@ -1,19 +1,25 @@
- Journal de travail : TP 06
+ J3 : Résolution du conflit entre arrondi et nouvelle TVA
 
-J1   Audit du dépôt
+La fusion des branches `arrondi` et `nouvelle-tva` a provoqué un conflit dans `src/Panier.java`, car les deux branches modifiaient la méthode `totalTtc()`.
 
- Premier commit
+La branche `arrondi` apportait l'arrondi du montant TTC à deux décimales. La branche `nouvelle-tva` introduisait un taux de TVA de 5,5 %.
 
-Hash du premier commit :
+J'ai choisi de combiner les deux modifications : conserver le taux de TVA de 5,5 % et arrondir le résultat à deux décimales.
 
-`af05abefdf7b09ee1e8b3e128cb19fd912a0624e`
+Après résolution, la compilation et l'exécution du programme ont réussi. Pour 10 € et 5,50 € HT, le programme affiche 16,35 € TTC.
 
-Analyse initiale
 
-Le dépôt inventaire-legacy a été créé à partir du script fourni dans le TP 06.
+ Approfondissement :Test de nettoyage avec git-filter-repo
 
-Une première inspection de l'historique Git sera réalisée avant toute modification.
+J'ai créé un clone indépendant nommé `essai` avec la commande
+`git clone --no-local`.
 
- Objectif
+J'ai installé et utilisé git-filter-repo pour retirer de l'historique
+les chemins `.env`, `src/Panier.java.bak` et `target/Panier.class`.
 
-Identifier les défauts du dépôt, nettoyer son historique et préparer sa publication sur GitHub.
+Le nettoyage a traité 18 commits et s'est terminé correctement.
+La vérification avec `git log --all --full-history` ne renvoie
+aucun résultat pour ces trois chemins.
+
+Le dépôt original a été conservé intact. Le nettoyage a été réalisé
+uniquement dans le clone `essai`.
