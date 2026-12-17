@@ -1,4 +1,3 @@
-
 public class Panier {
     private double total;
     private double tauxTva = 0.20;
