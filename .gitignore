@@ -1,0 +1,23 @@
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+
+# Java
+*.class
+target/
+*.jar
+
+# Sauvegardes
+*.bak
+*.tmp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Système
+.DS_Store
+Thumbs.db
