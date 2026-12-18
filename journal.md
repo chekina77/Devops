@@ -127,3 +127,8 @@ hint: Disable this message with "git config set advice.skippedCherryPicks false"
 Successfully rebased and updated refs/heads/main.
 
 Git a ignoré le commit amendé 2183294 car son contenu était déjà présent dans l'historique distant. La correction du message aurait dû être faite avant de publier le commit X à l'étape 10. Après publication, modifier son message avec amend a réécrit son historique sans permettre de conserver cette correction lors du rebase.
+
+## Étape 18 — Liens vers le commit et l'Issue
+
+- Commit : https://github.com/chekina77/devops/commit/3f019c5
+- Issue : https://github.com/chekina77/devops/issues/12
