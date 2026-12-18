@@ -50,3 +50,11 @@ Graphe obtenu
 978481a  Modification depuis git
 af3c475  Ajoute le journal et le README du TP05
 7b9fd4b  Initialise le dépôt de démonstration du TP05
+
+## Étape 4 — Vérification des remotes
+
+### git remote -v
+origin  https://github.com/chekina77/devops.git (fetch)
+origin  https://github.com/chekina77/devops.git (push)
+ssh-origin  git@github.com:chekina77/devops.git (fetch)
+ssh-origin  git@github.com:chekina77/devops.git (push)
