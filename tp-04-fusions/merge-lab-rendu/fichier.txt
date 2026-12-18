@@ -1,0 +1,4 @@
+Ligne 1 : Version combinée des modifications de main et feature-c
+Ligne 2 : Branche principale
+Ligne 3 : TP04 DevOps
+Ligne 4 : Ma Première modification sur feature-a
