@@ -94,3 +94,36 @@ Au cours de ce TP, j'ai rencontré plusieurs difficultés lors de la manipulatio
 6. **Configuration des remotes :** j'ai configuré deux connexions au même dépôt GitHub, `origin` en HTTPS et `ssh-origin` en SSH. J'ai vérifié leur configuration avec `git remote -v`.
 
 Ces difficultés m'ont permis de mieux comprendre la synchronisation entre les dépôts locaux et distants, le suivi des branches et la gestion des modifications effectuées directement sur GitHub.
+
+## Étape 11 — Résultat du push après amend
+
+Message de rejet obtenu :
+
+To https://github.com/chekina77/devops.git
+ ! [rejected]        HEAD -> TP5 (non-fast-forward)
+error: failed to push some refs to 'https://github.com/chekina77/devops.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+counterpart. If you want to integrate the remote changes, use 'git pull'
+before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+## Étape 13 — Prédiction avant git push --force-with-lease
+
+Je prévois que git push --force-with-lease va refuser le push, car GitHub contient maintenant le commit B1, alors que mon poste A connaît encore l'ancienne référence origin/TP5 correspondant au commit X. La protection doit empêcher d'écraser le travail publié par B.
+
+Réponse exacte de git push --force-with-lease :
+
+To https://github.com/chekina77/devops.git
+ ! [rejected]        HEAD -> TP5 (stale info)
+error: failed to push some refs to 'https://github.com/chekina77/devops.git'
+
+## Étape 15 — Résultat du rebase
+
+Réponse exacte de git rebase origin/TP5 :
+
+warning: skipped previously applied commit 2183294
+hint: use --reapply-cherry-picks to include skipped commits
+hint: Disable this message with "git config set advice.skippedCherryPicks false"
+Successfully rebased and updated refs/heads/main.
+
+Git a ignoré le commit amendé 2183294 car son contenu était déjà présent dans l'historique distant. La correction du message aurait dû être faite avant de publier le commit X à l'étape 10. Après publication, modifier son message avec amend a réécrit son historique sans permettre de conserver cette correction lors du rebase.
